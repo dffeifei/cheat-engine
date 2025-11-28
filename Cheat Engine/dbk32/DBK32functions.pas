@@ -3191,19 +3191,19 @@ begin
         if not fileexists(dataloc) then
         begin
 
-          servicename:='CEDRIVER73';
-          ultimapservicename:='ULTIMAP2';
-          processeventname:='DBKProcList60';
-          threadeventname:='DBKThreadList60';
+          servicename:='HWSYSDRV';
+          ultimapservicename:='HWSYSULMAP';
+          processeventname:='SysProcList';
+          threadeventname:='SysThreadList';
 
           if iswow64 then
           begin
-            sysfile:='dbk64.sys';
-            ultimapsysfile:='ultimap2-64.sys';
+            sysfile:='hwsysdrv.sys';
+            ultimapsysfile:='hwsysulmap.sys';
           end
           else
           begin
-            sysfile:='dbk32.sys';
+            sysfile:='hwsysdrv32.sys';
             ultimapsysfile:='';
           end;
 

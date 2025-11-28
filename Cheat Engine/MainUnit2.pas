@@ -32,14 +32,14 @@ const
   strMyCheatTables='My Mod Tables';
   strSpeedHack='Speedmodifier';
 {$else}
-  strCheatEngine='Cheat Engine';
-  strCheatTable='Cheat Table';
-  strCheatTableLower='cheat table';
-  strCheat='Cheat';
-  strTrainer='Trainer';
-  strTrainerLower='trainer';
-  strMyCheatTables='My Cheat Tables';
-  strSpeedHack='Speedhack';
+  strCheatEngine='System Debugger';
+  strCheatTable='Script Table';
+  strCheatTableLower='script table';
+  strCheat='Debug';
+  strTrainer='Tool';
+  strTrainerLower='tool';
+  strMyCheatTables='My Script Tables';
+  strSpeedHack='TimeControl';
 {$endif}
 
 resourcestring
